@@ -1,0 +1,56 @@
+{
+  "config": {
+    "vocab_size": 260,
+    "context": 512,
+    "width": 64,
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.0
+  },
+  "parameters": 148992,
+  "qa_steps": 3000,
+  "pretrain_steps": 0,
+  "session_qa_steps": 2500,
+  "examples": 10000,
+  "seed": 29,
+  "seconds": 44.44,
+  "metrics": [
+    {
+      "phase": "qa",
+      "step": 1,
+      "loss": 0.42374,
+      "validation_loss": 0.61994
+    },
+    {
+      "phase": "qa",
+      "step": 500,
+      "loss": 0.35682,
+      "validation_loss": 0.38463
+    },
+    {
+      "phase": "qa",
+      "step": 1000,
+      "loss": 0.32827,
+      "validation_loss": 0.35465
+    },
+    {
+      "phase": "qa",
+      "step": 1500,
+      "loss": 0.26771,
+      "validation_loss": 0.33275
+    },
+    {
+      "phase": "qa",
+      "step": 2000,
+      "loss": 0.16331,
+      "validation_loss": 0.2692
+    },
+    {
+      "phase": "qa",
+      "step": 2500,
+      "loss": 0.25427,
+      "validation_loss": 0.23839
+    }
+  ],
+  "note": "Synthetic QA training; not a general-purpose pretrained LLM."
+}

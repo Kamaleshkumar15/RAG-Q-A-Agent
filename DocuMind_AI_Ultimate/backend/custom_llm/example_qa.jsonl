@@ -1,0 +1,3 @@
+{"question":"How much training allowance is given?","passages":[{"label":"S1","excerpt":"Every employee receives an annual training allowance of INR 12,000."}],"answer":"S1|INR 12,000"}
+{"question":"What are the standard working days?","passages":[{"label":"S1","excerpt":"Standard workdays are Monday through Friday."}],"answer":"S1|Monday through Friday"}
+{"question":"Who is the CEO?","passages":[{"label":"S1","excerpt":"The company permits flexible working hours."}],"answer":"NONE"}

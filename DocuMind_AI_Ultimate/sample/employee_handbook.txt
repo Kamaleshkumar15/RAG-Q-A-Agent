@@ -1,0 +1,13 @@
+DOCUMIND SAMPLE — Fictional employee handbook
+
+Northstar Analytics is a fictional company used for testing. Its employee handbook was published on January 10, 2026.
+
+Working hours: The standard workday is 9:00 AM to 6:00 PM, Monday through Friday, including a one-hour lunch break. Employees can work remotely up to two days per week with manager approval.
+
+Leave: Full-time employees receive 18 days of annual paid leave and 8 days of sick leave. Annual leave requests should be submitted at least five working days in advance.
+
+Learning and development: Every employee receives an annual training allowance of INR 12,000 for approved courses, certifications, and workshops. The allowance resets on January 1 each year.
+
+Security: Employees must use multi-factor authentication. Suspected phishing emails should be reported to the IT help desk. Do not share confidential credentials.
+
+Travel: Domestic business travel must be pre-approved by a department manager. Expense claims should be submitted within 15 calendar days after return.

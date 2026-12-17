@@ -1,0 +1,710 @@
+{
+  "count": 100,
+  "exact_correct": 36,
+  "exact_source_matches": 18,
+  "seconds": 1.098,
+  "seed": 91842,
+  "cases": [
+    {
+      "question": "When does the Lotus meeting start?",
+      "expected": "S2|12:00 PM",
+      "generated": "S2|1:00 PM",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When is the Fern report due?",
+      "expected": "S2|79 calendar days",
+      "generated": "S2|78 calendar days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Delta?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the price of the Iris plan?",
+      "expected": "S2|3900 rupees",
+      "generated": "S2|4800 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What color is the Iris folder?",
+      "expected": "S1|blue",
+      "generated": "S1|blue",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "When is the Fern report due?",
+      "expected": "S2|98 calendar days",
+      "generated": "S2|88 calendar days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Harbor?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "When does the Aster meeting start?",
+      "expected": "S2|10:00 PM",
+      "generated": "S2|1:00 PM",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the Iris annual training allowance?",
+      "expected": "S1|500 rupees",
+      "generated": "S1|2500 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the price of the Ember plan?",
+      "expected": "S1|6600 rupees",
+      "generated": "S1|3300 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Cedar hall?",
+      "expected": "S1|96 people",
+      "generated": "S1|88 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Fern hall?",
+      "expected": "S1|59 people",
+      "generated": "S1|88 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Aster hall?",
+      "expected": "S1|61 people",
+      "generated": "S1|41 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When does the Aster meeting start?",
+      "expected": "S2|4:00 PM",
+      "generated": "S2|4:00 PM",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "Where is the Cedar office?",
+      "expected": "S1|Madurai",
+      "generated": "S1|Madurai",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "When is the Aster report due?",
+      "expected": "S2|75 calendar days",
+      "generated": "S2|72 calendar days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the price of the Ember plan?",
+      "expected": "S2|2500 rupees",
+      "generated": "S2|222200 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When is the Aster report due?",
+      "expected": "S1|23 calendar days",
+      "generated": "S1|28 calendar days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Juniper?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the price of the Juniper plan?",
+      "expected": "S2|8000 rupees",
+      "generated": "S2|2000 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Iris?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Iris hall?",
+      "expected": "S1|87 people",
+      "generated": "S1|88 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Aster?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Juniper?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "When is the Granite report due?",
+      "expected": "S1|96 calendar days",
+      "generated": "S1|84 calendalendays",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "How much paid leave do Cedar employees receive?",
+      "expected": "S2|17 days",
+      "generated": "S2|25 days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the Fern annual training allowance?",
+      "expected": "S1|33000 rupees",
+      "generated": "S1|40000 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Fern?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "When is the Harbor report due?",
+      "expected": "S1|89 calendar days",
+      "generated": "S1|89 calendar days",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "What is the Delta annual training allowance?",
+      "expected": "S1|11500 rupees",
+      "generated": "S1|15000 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the Iris annual training allowance?",
+      "expected": "S2|12500 rupees",
+      "generated": "S2|25500 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Kite?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the Harbor annual training allowance?",
+      "expected": "S1|41500 rupees",
+      "generated": "S1|42500 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When does the Cedar meeting start?",
+      "expected": "S2|7:00 PM",
+      "generated": "S2|9:00 PM",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Granite hall?",
+      "expected": "S1|88 people",
+      "generated": "S1|8 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When does the Juniper meeting start?",
+      "expected": "S1|2:00 PM",
+      "generated": "S1|9:00 PM",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When does the Granite meeting start?",
+      "expected": "S2|8:00 PM",
+      "generated": "S2|4:00 PM",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Iris hall?",
+      "expected": "S1|87 people",
+      "generated": "S1|88 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Granite?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the price of the Banyan plan?",
+      "expected": "S1|1200 rupees",
+      "generated": "S1|100 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When is the Juniper report due?",
+      "expected": "S2|10 calendar days",
+      "generated": "S2|200 PM",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Kite?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Kite hall?",
+      "expected": "S1|89 people",
+      "generated": "S1|88 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Aster hall?",
+      "expected": "S2|99 people",
+      "generated": "S2|58 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "How much paid leave do Iris employees receive?",
+      "expected": "S2|87 days",
+      "generated": "S2|9 days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When does the Banyan meeting start?",
+      "expected": "S1|11:00 PM",
+      "generated": "S1|1:00 PM",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the price of the Banyan plan?",
+      "expected": "S2|8800 rupees",
+      "generated": "S2|2800 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When does the Cedar meeting start?",
+      "expected": "S2|5:00 PM",
+      "generated": "S2|M",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "How much paid leave do Iris employees receive?",
+      "expected": "S1|60 days",
+      "generated": "S2|90 days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the Fern annual training allowance?",
+      "expected": "S1|25000 rupees",
+      "generated": "S1|10000 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Where is the Harbor office?",
+      "expected": "S2|Madurai",
+      "generated": "S2|Madurai",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "What is the Juniper annual training allowance?",
+      "expected": "S1|25000 rupees",
+      "generated": "S1|25000 rupees",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "What is the price of the Granite plan?",
+      "expected": "S1|4500 rupees",
+      "generated": "S1|300 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Delta?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "When does the Ember meeting start?",
+      "expected": "S2|10:00 PM",
+      "generated": "S2|1:00 PM",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What color is the Iris folder?",
+      "expected": "S1|green",
+      "generated": "S1|gren",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What color is the Ember folder?",
+      "expected": "S1|orange",
+      "generated": "S1|gren",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the price of the Aster plan?",
+      "expected": "S1|600 rupees",
+      "generated": "S1|8300 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When does the Iris meeting start?",
+      "expected": "S2|7:00 PM",
+      "generated": "S2|5:00 PM",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Where is the Banyan office?",
+      "expected": "S2|Coimbatore",
+      "generated": "S2|Coimbatore",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "What is the Lotus annual training allowance?",
+      "expected": "S2|27500 rupees",
+      "generated": "S2|25500 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Delta?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "How much paid leave do Delta employees receive?",
+      "expected": "S2|76 days",
+      "generated": "S2|70 days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the price of the Ember plan?",
+      "expected": "S1|300 rupees",
+      "generated": "S1|4200 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When is the Granite report due?",
+      "expected": "S2|22 calendar days",
+      "generated": "S2|2 calendar days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When does the Kite meeting start?",
+      "expected": "S2|9:00 PM",
+      "generated": "S2|9:00 PM",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "When does the Ember meeting start?",
+      "expected": "S1|5:00 PM",
+      "generated": "S1|5:00 PM",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "What is the price of the Delta plan?",
+      "expected": "S1|7800 rupees",
+      "generated": "S1|8800 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Fern?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Ember?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "Where is the Kite office?",
+      "expected": "S1|Madurai",
+      "generated": "S1|Madurai",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "When is the Lotus report due?",
+      "expected": "S1|44 calendar days",
+      "generated": "S1|44 calendar days",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "When does the Ember meeting start?",
+      "expected": "S1|5:00 PM",
+      "generated": "S1|5:00 PM",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "Who is the CEO of Cedar?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "When is the Fern report due?",
+      "expected": "S1|27 calendar days",
+      "generated": "S2|58 calendar days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Juniper?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "Where is the Harbor office?",
+      "expected": "S1|Trichy",
+      "generated": "S1|Salem",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the price of the Cedar plan?",
+      "expected": "S2|5000 rupees",
+      "generated": "S2|5000 rupees",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "What is the price of the Ember plan?",
+      "expected": "S2|7600 rupees",
+      "generated": "S2|7800 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Where is the Aster office?",
+      "expected": "S1|Erode",
+      "generated": "S1|Erode",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "Where is the Harbor office?",
+      "expected": "S2|Coimbatore",
+      "generated": "S2|Coimbatore",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "Who is the CEO of Harbor?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "Where is the Iris office?",
+      "expected": "S1|Erode",
+      "generated": "S1|Erode",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "When is the Granite report due?",
+      "expected": "S1|41 calendar days",
+      "generated": "S1|41 calendale",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the price of the Banyan plan?",
+      "expected": "S1|300 rupees",
+      "generated": "S1|22200 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When is the Fern report due?",
+      "expected": "S1|25 calendar days",
+      "generated": "S2|11 calendar days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What color is the Banyan folder?",
+      "expected": "S1|purple",
+      "generated": "S1|purple",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "When does the Aster meeting start?",
+      "expected": "S1|9:00 PM",
+      "generated": "S1|2:00 PM",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Delta hall?",
+      "expected": "S2|36 people",
+      "generated": "S2|48 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What color is the Granite folder?",
+      "expected": "S2|orange",
+      "generated": "S2|grange",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When is the Banyan report due?",
+      "expected": "S2|11 calendar days",
+      "generated": "S2|12 calendar days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "When is the Iris report due?",
+      "expected": "S1|85 calendar days",
+      "generated": "S2|28 calendar days",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Granite hall?",
+      "expected": "S2|66 people",
+      "generated": "S2|2 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Iris hall?",
+      "expected": "S1|5 people",
+      "generated": "S1|89 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Delta hall?",
+      "expected": "S1|73 people",
+      "generated": "S1|88 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Who is the CEO of Delta?",
+      "expected": "NONE",
+      "generated": "NONE",
+      "correct": true,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the capacity of the Granite hall?",
+      "expected": "S1|69 people",
+      "generated": "S1|88 people",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "Where is the Aster office?",
+      "expected": "S1|Erode",
+      "generated": "S1|Erode",
+      "correct": true,
+      "exact_source_match": true
+    },
+    {
+      "question": "What is the price of the Granite plan?",
+      "expected": "S2|4500 rupees",
+      "generated": "S2|800 rupees",
+      "correct": false,
+      "exact_source_match": false
+    },
+    {
+      "question": "What is the Iris annual training allowance?",
+      "expected": "S1|14000 rupees",
+      "generated": "S1|10000 rupees",
+      "correct": false,
+      "exact_source_match": false
+    }
+  ],
+  "note": "Synthetic held-out seed, not a benchmark of arbitrary real documents. Source match does not imply correctness."
+}

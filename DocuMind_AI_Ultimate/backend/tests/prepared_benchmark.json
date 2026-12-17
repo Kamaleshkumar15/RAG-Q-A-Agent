@@ -1,0 +1,7 @@
+{
+  "chunks": 1000,
+  "queries": 100,
+  "median_ms": 1.397,
+  "p95_ms": 1.708,
+  "note": "Synthetic prepared index search and sentence selection, not accuracy or UI latency; no LLM or embedding generation."
+}
